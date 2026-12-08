@@ -4,7 +4,7 @@
 
 Bucharest, Romania 🇷🇴
 
-> *"Design is not just what it looks like and feels like. Design is how it works."*
+> *"Real artists ship."*
 >
 > **- Steve Jobs**
 
@@ -12,31 +12,51 @@ Bucharest, Romania 🇷🇴
 
 ### 🐻 What I'm building
 
-**CNT Group** - one ecosystem, three brands, each with its own bear:
+**CNT Group** - one ecosystem, three brands:
 
-- **CNT BearByte** - software on demand: websites, e-commerce, AI pipelines, mobile apps and games. My main line of work, with recurring clients.
-- **CNT Koala** - print on demand: canvases, apparel, banners, roll-ups, business cards, UV printed items, all produced in house.
-- **CNT Apparel** - gym-to-street clothing, *Built Wild.* Own designs, own printing. [cnt-apparel.com](https://cnt-apparel.com)
+- **[CNT BearByte](https://cnt-bearbyte.com)** - software on demand: websites, e-commerce, AI pipelines, mobile apps and games. My main line of work, with recurring clients.
+- **[CNT Koala](https://cnt-koala.com)** - print on demand: canvases, apparel, banners, roll-ups, business cards, UV printed items, all produced in house.
+- **[CNT Apparel](https://cnt-apparel.com)** - gym-to-street clothing, *Built Wild.* Own designs, own printing.
 - **CNT Admin** - one internal dashboard over all three shops.
 
 All storefronts run on Next.js 15 + Prisma + Postgres, containerized on a single VM behind Cloudflare, with CI/CD per site.
 
-### 🤖 AI & ML
+### 🧩 BearByte projects
 
-- **LoRA video and image pipeline** on RunPod for character consistency across shots. 100+ LoRAs trained (SDXL with kohya_ss, Wan 2.2 with musubi-tuner), Qwen Image Edit for edits, and a fine-tuned LLM that writes shot and motion descriptions. Used in production for client content and my own ads.
-- **Local LLM server** on a Quadro P6000 workstation: Ollama, Qwen3 and Qwen3-Coder, Open WebUI, remote access over Tailscale.
+All 13 case studies live on [cnt-bearbyte.com/proiecte](https://cnt-bearbyte.com/proiecte).
 
-### 🎮 Games
+**Web**
 
-- **Banana Bear** series in Godot 4: a vertical runner and a survivors-like, built for mobile with rewarded ads and IAP. App Store release coming.
+| Project | What it is | Status |
+|---------|------------|--------|
+| [CNT Koala](https://cnt-bearbyte.com/proiecte/cnt-print) | Online print shop with a live configurator: sizes, materials, quantities, instant pricing, uploads up to 100 MB | Launching |
+| [CNT Apparel](https://cnt-bearbyte.com/proiecte/cnt-apparel) | Gym apparel store: catalog, cart, guest checkout, card and cash on delivery, own admin | Live |
+| [FanTV](https://cnt-bearbyte.com/proiecte/fantv) | White-label second-screen platform for fan communities: live video, chat, polls, tickets, per-club branding (Next.js, Fastify, PostgreSQL) | Working prototype |
+| [Catering management platform](https://cnt-bearbyte.com/proiecte/platforma-catering) | App for a public institution: meal orders, deliveries tracked on a map, QR confirmation, real-time updates (Next.js 15, Prisma, PostgreSQL) | Delivered |
+| [ML fitness app](https://cnt-bearbyte.com/proiecte/aplicatie-fitness-ml) | Generates personalized workout and meal plans from the user's profile (React, Django, Java, Python ML) | Working prototype |
 
-### 🛠️ Other things I've shipped
+**Brand identity + websites**
 
-- White-label second-screen sports streaming platform (Next.js, Fastify, PostgreSQL, Redis, PeerTube, Stripe)
-- Catering management PWA for a public institution (Next.js, Prisma, SSE, QR codes, Leaflet maps)
-- Presentation and e-commerce sites for local businesses
-- **CNT Photo** - local AI photo collage desktop app (PySide6, OpenCV saliency cropping, CMYK export with ICC profiles)
-- **CNT Budget** - invoicing and budgeting desktop app in Rust
+| Project | What it is | Status |
+|---------|------------|--------|
+| [CYM Garage](https://cnt-bearbyte.com/proiecte/cym-garage) | Site and identity for a custom 3D printing workshop, chameleon logo built from the letters CYM | Delivered |
+| [Andi Art Printer](https://cnt-bearbyte.com/proiecte/andi-art-printer) | Presentation site and new logo for a print and design firm, orders routed to CNT Koala | Delivered |
+| [BLP Agency](https://cnt-bearbyte.com/proiecte/identitate-blp-agency) | Full identity and website, end to end | Delivered |
+| [NADIM](https://cnt-bearbyte.com/proiecte/identitate-nadim) | Visual identity | Delivered |
+
+**AI**
+
+| Project | What it is | Status |
+|---------|------------|--------|
+| [AI video pipeline](https://cnt-bearbyte.com/proiecte/pipeline-video-ai) | Consistent characters across shots via self-trained LoRAs (SDXL, Wan 2.2) on cloud GPUs, 100+ LoRAs trained | Experiment |
+| [In-house AI infrastructure](https://cnt-bearbyte.com/proiecte/infrastructura-ai) | Self-hosted LLM server: open models, chat UI, private remote access, data never leaves the company (Ollama, Open WebUI, Docker) | Internal use |
+
+**Games and tools**
+
+| Project | What it is | Status |
+|---------|------------|--------|
+| [CNT bear mobile games](https://cnt-bearbyte.com/proiecte/jocuri-mobile-ursul-cnt) | Two 2D Godot 4 games: Banana Bear Survivors (survivor-like) and Chaos Boulevard (three-lane runner) | In development |
+| [CNT Budget](https://cnt-bearbyte.com/proiecte/cnt-budget) | Budgeting and invoicing desktop app in Rust, data stays local | Internal use |
 
 ### 📂 Public repos
 
@@ -67,4 +87,4 @@ Most of my current work lives in private repos.
 
 ### 🤝 Work with me
 
-Need a site, a shop, an AI pipeline or a game? Open an issue on any public repo or find me through [cnt-apparel.com](https://cnt-apparel.com).
+Need a site, a shop, an AI pipeline or a game? Get a quote or book a call on **[cnt-bearbyte.com](https://cnt-bearbyte.com)**.
